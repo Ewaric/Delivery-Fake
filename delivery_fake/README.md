@@ -4,6 +4,24 @@ A new Flutter project.
 
 ## Getting Started
 
+
+
+## Próximos Passos
+
+Criar OrderEntity e simular pedido (pendente → a caminho → entregue).
+
+Criar UI do pedido com Stepper ou Timeline para mostrar status.
+
+Ligar login → tela de pedidos → mapa com rotas no Navigator.
+
+Publicar no GitHub e postar vídeo no LinkedIn.
+
+
+
+
+
+## ----------------------------------------------------------------------------------------------------------------------------- ##
+
 This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
